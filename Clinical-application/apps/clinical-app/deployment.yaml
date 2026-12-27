@@ -4,7 +4,7 @@ metadata:
   name: clinical-app
   namespace: myapp
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: clinical-app
