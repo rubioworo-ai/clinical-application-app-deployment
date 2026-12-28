@@ -1,0 +1,15 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: myapp-release
+  namespace: flux-system
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: myapp
+  install:
+    createNamespace: true
+  interval: 10s
+  storageNamespace: helmnamespace
+  targetNamespace: helmnamespace
