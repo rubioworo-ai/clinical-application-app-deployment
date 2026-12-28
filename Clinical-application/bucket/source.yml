@@ -1,0 +1,13 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: Bucket
+metadata:
+  name: minioapp
+  namespace: flux-system 
+spec:
+  interval: 2m
+  provider: generic
+  bucketName: myfluxbucket
+  endpoint: minio.minio.svc.cluster.local:9000
+  insecure: true
+  secretRef:
+    name: minio-creds
