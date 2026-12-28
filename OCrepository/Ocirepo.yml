@@ -10,4 +10,4 @@ spec:
   secretRef:
     name: quay-auth
   ref:
-    tag: latest
+    tag: v1.1.0
