@@ -1,0 +1,13 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: my-app-manifest
+  namespace: flux-system
+spec:
+  interval: 5m
+  url: oci://quay.io/ubiowororuki/my-app-manifest
+  provider: generic
+  secretRef:
+    name: quay-auth
+  ref:
+    tag: latest
