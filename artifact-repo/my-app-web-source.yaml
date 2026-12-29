@@ -8,7 +8,7 @@ spec:
   interval: 2m0s
   provider: generic
   ref:
-    tag: d3bc009
+    tag: 05c748a
   secretRef:
     name: quay-auth
   url: oci://quay.io/ubiowororuki/my-app-web
