@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -17,20 +18,20 @@ spec:
         - name: mysecret
       containers:
         - name: myapp
-          image:  rukevweubio/mario-game-ubio:latest 
+          image: rukevweubio/mario-game-ubio:latest
           ports:
             - containerPort: 80
               name: http
           readinessProbe:
             httpGet:
               port: 80
-              path: / 
+              path: /
             initialDelaySeconds: 10
             periodSeconds: 15
           livenessProbe:
             httpGet:
-              port: 80  
-              path: / 
+              port: 80
+              path: /
             initialDelaySeconds: 10
             periodSeconds: 15
           resources:
