@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+name: web-demo
+namespace: oci-manifests-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: web-demo
+  template:
+    metadata:
+      labels:
+        app: web-demo
+  spec:
+    containers:
+      - name: web
+        image: nginx:1.27-alpine
+        ports:
+          - containerPort: 80
