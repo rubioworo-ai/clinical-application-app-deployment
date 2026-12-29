@@ -1,0 +1,15 @@
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: nginx-helm
+  namespace: flux-system
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: nginx-oci
+  install:
+    createNamespace: true
+  interval: 10s
+  storageNamespace: helmnamespace
+  targetNamespace: helmnamespace
